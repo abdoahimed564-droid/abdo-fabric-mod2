@@ -1,0 +1,82 @@
+name: Build Fabric Mod (.jar)
+
+on:
+  push:
+    branches: [ "26.4" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java 25 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          java-version: '25'
+          distribution: 'temurin'
+
+      - name: Check Gradle Wrapper availability
+        id: wrapper
+        run: |
+          if [ -f "./gradlew" ] && [ -f "./gradle/wrapper/gradle-wrapper.jar" ]; then
+            chmod +x ./gradlew
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Setup Gradle 9.2.1 (fallback when wrapper jar is missing)
+        if: steps.wrapper.outputs.exists != 'true'
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.2.1'
+
+      - name: Build Fabric Mod (26.4) with Wrapper
+        if: steps.wrapper.outputs.exists == 'true'
+        run: |
+          set -o pipefail
+          ./gradlew build --no-daemon --stacktrace 2>&1 | tee gradle-build.log
+
+      - name: Build Fabric Mod (26.4) with Gradle
+        if: steps.wrapper.outputs.exists != 'true'
+        run: |
+          set -o pipefail
+          gradle build --no-daemon --stacktrace 2>&1 | tee gradle-build.log
+
+      - name: Print Diagnostics on Failure
+        if: failure()
+        run: |
+          echo "=== gradle.properties (sanitized) ==="
+          grep -viE "token|password|secret|apikey|api_key|auth" gradle.properties || true
+          echo ""
+          echo "=== settings.gradle ==="
+          cat settings.gradle || true
+          echo ""
+          echo "=== build.gradle plugins & dependencies ==="
+          grep -nE "plugins|fabric-loom|loom_version|maven-publish|mappings|minecraft|fabric-loader|fabric-api|implementation|sourceCompatibility|targetCompatibility|release" build.gradle || true
+          echo ""
+          echo "=== Failing Build Log (last 80 non-daemon lines) ==="
+          if [ -f gradle-build.log ]; then
+            grep -vE "org.gradle.launcher.daemon.|at java.base/jdk.internal.reflect." gradle-build.log | tail -n 80 || true
+          else
+            echo "(gradle-build.log not created)"
+          fi
+
+      - name: Collect Release JAR (excluding sources/dev)
+        run: |
+          mkdir -p dist-jars
+          find build/libs -maxdepth 1 -name "*.jar" ! -name "*-sources.jar" ! -name "*-dev.jar" -exec cp {} dist-jars/ \;
+          ls -la dist-jars/
+
+      - name: Upload Mod JAR Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: emerald_forge-mc26.4-jar
+          path: dist-jars/*.jar
+          if-no-files-found: error
