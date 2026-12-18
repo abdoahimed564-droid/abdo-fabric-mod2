@@ -15,7 +15,7 @@ public class EmeraldforgeMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        LOGGER.info("Initializing {} ({}) for Fabric MC 26.2", "Emerald Forge", MOD_ID);
+        LOGGER.info("Initializing {} ({}) for Fabric MC 26.4", "Emerald Forge", MOD_ID);
         ModPayloads.registerPayloads();
         ModBlocks.register();
         ModItems.register();
