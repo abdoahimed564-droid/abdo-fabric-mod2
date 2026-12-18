@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "emerald_forge:block/neon_core_block"
-  }
-}
