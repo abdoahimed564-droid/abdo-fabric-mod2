@@ -1,40 +1,14 @@
-# gradle
-
+# Gradle & Java Build Outputs
 .gradle/
 build/
+dist-jars/
 out/
-classes/
-
-# eclipse
-
-*.launch
-
-# idea
-
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# vscode
-
-.settings/
-.vscode/
-bin/
-.classpath
-.project
-
-# macos
-
-*.DS_Store
-
-# fabric
-
 run/
+*.class
+*.log
 
-# java
-
-hs_err_*.log
-replay_*.log
-*.hprof
-*.jfr
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
