@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "emerald_forge",
+  "version": "${version}",
+  "name": "Emerald Forge",
+  "description": "A custom Minecraft Fabric utility mod with action items, custom GUIs, slash commands, and visual procedures.",
+  "authors": [
+    "abdo"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/"
+  },
+  "license": "MIT",
+  "icon": "assets/emerald_forge/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.abdo.emerald_forge.EmeraldforgeMod"
+    ],
+    "client": [
+      "com.abdo.emerald_forge.EmeraldforgeModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
