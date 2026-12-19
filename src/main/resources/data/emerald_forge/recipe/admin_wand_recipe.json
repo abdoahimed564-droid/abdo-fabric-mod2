@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "A",
+    "B"
+  ],
+  "key": {
+    "A": "emerald_forge:strong_2",
+    "B": "minecraft:debug_stick"
+  },
+  "result": {
+    "id": "emerald_forge:admin_wand",
+    "count": 1
+  }
+}
