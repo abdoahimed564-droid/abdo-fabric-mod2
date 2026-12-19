@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "crystal_miner",
+  "version": "${version}",
+  "name": "Crystal Miner Pack",
+  "description": "حزمة تعدين متكاملة بسرعة حفر ورؤية ليلية وخام مضيء وزجاج كريستالي شفاف.",
+  "authors": [
+    "abdo"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/"
+  },
+  "license": "MIT",
+  "icon": "assets/crystal_miner/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.abdo.crystal_miner.CrystalminerpackMod"
+    ],
+    "client": [
+      "com.abdo.crystal_miner.CrystalminerpackModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
