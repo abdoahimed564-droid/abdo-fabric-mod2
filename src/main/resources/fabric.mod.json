@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "crystal_miner",
+  "version": "${version}",
+  "name": "Crystal Miner",
+  "description": "Fast crystal mining tools with 10x10 quarry break, glowing crystal ore, /mine me",
+  "authors": [
+    "abdo"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/"
+  },
+  "license": "MIT",
+  "icon": "assets/crystal_miner/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.abdo.crystal_miner.CrystalminerMod"
+    ],
+    "client": [
+      "com.abdo.crystal_miner.CrystalminerModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
