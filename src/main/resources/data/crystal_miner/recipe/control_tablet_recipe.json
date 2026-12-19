@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "AEA"
+  ],
+  "key": {
+    "A": "minecraft:iron_ingot",
+    "B": "crystal_miner:crystal_shard",
+    "C": "minecraft:redstone",
+    "D": "minecraft:diamond",
+    "E": "minecraft:emerald"
+  },
+  "result": {
+    "id": "crystal_miner:miner_control_tablet",
+    "count": 1
+  }
+}
