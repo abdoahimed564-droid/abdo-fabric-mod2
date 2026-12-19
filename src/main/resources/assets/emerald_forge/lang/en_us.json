@@ -1,0 +1,3 @@
+// أضف السطرين داخل lang/en_us.json (مع فاصلة بعد السطر السابق):
+// "item.emerald_forge.super_pickaxe_5x5": "Super Pickaxe 5x5",
+// "msg.emerald_forge.pickaxe_5x5": "5x5 area cleared (%s blocks)!"
