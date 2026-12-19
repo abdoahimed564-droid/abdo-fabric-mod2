@@ -1,0 +1,12 @@
+{
+  "item.crystal_miner.crystal_shard": "Crystal Shard",
+  "item.crystal_miner.crystal_pickaxe": "Crystal Quarry Pickaxe",
+  "item.crystal_miner.crystal_axe": "Crystal Swift Axe",
+  "item.crystal_miner.miner_control_tablet": "Gift Control Tablet",
+  "item.crystal_miner.crystal_apple": "Crystal Miner Apple",
+  "block.crystal_miner.glowing_crystal_ore": "Glowing Crystal Ore",
+  "block.crystal_miner.crystal_core_block": "Crystal Core Block",
+  "gui.crystal_miner.gift_control_gui.title": "Gift Control Panel",
+  "gui.crystal_miner.mining_boost_gui.title": "Crystal Mine Hub",
+  "itemGroup.crystal_miner.main": "Crystal Miner"
+}

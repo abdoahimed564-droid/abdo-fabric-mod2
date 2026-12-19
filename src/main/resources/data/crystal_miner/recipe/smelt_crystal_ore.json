@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "crystal_miner:glowing_crystal_ore",
+  "result": {
+    "id": "crystal_miner:crystal_shard",
+    "count": 2
+  },
+  "experience": 2.5,
+  "cookingtime": 120
+}
