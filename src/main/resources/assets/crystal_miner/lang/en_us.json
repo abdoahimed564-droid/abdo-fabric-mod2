@@ -1,0 +1,9 @@
+{
+  "item.crystal_miner.crystal_pickaxe": "Crystal Pickaxe",
+  "item.crystal_miner.crystal_axe": "Crystal Axe",
+  "item.crystal_miner.crystal_shard": "Luminous Crystal",
+  "block.crystal_miner.crystal_ore": "Crystal Ore Block",
+  "block.crystal_miner.crystal_glass": "Crystal Glass",
+  "gui.crystal_miner.crystal_miner_gui.title": "Crystal Miner Kit",
+  "itemGroup.crystal_miner.main": "Crystal Miner Pack"
+}
