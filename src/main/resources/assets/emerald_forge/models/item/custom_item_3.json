@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "emerald_forge:item/custom_item_3_tex"
+  }
+}
