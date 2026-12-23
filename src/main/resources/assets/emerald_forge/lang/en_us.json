@@ -1,0 +1,11 @@
+{
+  "item.emerald_forge.admin_wand": "Admin Wand",
+  "item.emerald_forge.warp_scroll": "Spawn Warp Scroll",
+  "item.emerald_forge.magic_item_3": "أداة جديدة 3",
+  "item.emerald_forge.warp_wand": "Arcane Warp Wand",
+  "item.emerald_forge.blink_scroll": "Home Blink Scroll",
+  "block.emerald_forge.neon_core_block": "Neon Core Block",
+  "block.emerald_forge.portal_altar": "Portal Altar Block",
+  "gui.emerald_forge.warp_gui_1.title": "Fast Teleport",
+  "itemGroup.emerald_forge.main": "Emerald Forge"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:ender_pearl"
+  ],
+  "result": {
+    "id": "emerald_forge:blink_scroll",
+    "count": 2
+  }
+}
