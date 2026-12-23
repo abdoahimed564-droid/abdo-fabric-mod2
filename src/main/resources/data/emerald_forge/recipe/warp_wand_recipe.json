@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "B",
+    "C"
+  ],
+  "key": {
+    "A": "minecraft:ender_pearl",
+    "B": "minecraft:amethyst_shard",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "emerald_forge:warp_wand",
+    "count": 1
+  }
+}
