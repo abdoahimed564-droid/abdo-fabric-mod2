@@ -1,0 +1,17 @@
+{
+  "item.emerald_forge.warp_scroll": "Spawn Warp Scroll",
+  "item.emerald_forge.pickaxe_3": "Super Pickaxe",
+  "item.emerald_forge.wand_4": "Command Wand",
+  "item.emerald_forge.axe_5": "Heavy Battle Axe",
+  "item.emerald_forge.admin_tool": "Admin Tool",
+  "item.emerald_forge.emerald_shard": "Emerald Shard",
+  "block.emerald_forge.neon_core_block": "Neon Core Block",
+  "block.emerald_forge.strong_2": "Reinforced Block",
+  "block.emerald_forge.emerald_beacon_block": "Emerald Beacon Block",
+  "block.emerald_forge.portal_anchor_block": "Portal Anchor Block",
+  "gui.emerald_forge.admin_gui_1.title": "Admin Control Panel",
+  "gui.emerald_forge.warp_gui_2.title": "Fast Teleport",
+  "gui.emerald_forge.shop_gui_3.title": "Rewards & Gifts",
+  "gui.emerald_forge.admin_panel.title": "Server Admin Panel",
+  "itemGroup.emerald_forge.main": "Emerald Forge"
+}
