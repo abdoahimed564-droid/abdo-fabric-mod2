@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "AEA"
+  ],
+  "key": {
+    "A": "minecraft:emerald",
+    "B": "minecraft:glass_pane",
+    "C": "minecraft:iron_ingot",
+    "D": "emerald_forge:forge_core",
+    "E": "minecraft:redstone"
+  },
+  "result": {
+    "id": "emerald_forge:admin_tablet",
+    "count": 1
+  }
+}
