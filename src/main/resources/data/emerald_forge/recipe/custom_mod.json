@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:oak_wood",
+    "minecraft:oak_wood"
+  ],
+  "result": {
+    "id": "emerald_forge:strong_2",
+    "count": 64
+  }
+}
