@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BCB",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:lapis_lazuli",
+    "B": "minecraft:emerald",
+    "C": "minecraft:diamond"
+  },
+  "result": {
+    "id": "emerald_forge:player_menu_gem",
+    "count": 1
+  }
+}
