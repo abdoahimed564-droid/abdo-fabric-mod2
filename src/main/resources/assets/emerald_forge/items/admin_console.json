@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "emerald_forge:block/admin_console"
+  }
+}
