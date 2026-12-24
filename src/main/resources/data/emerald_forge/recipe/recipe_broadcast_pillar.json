@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EEE"
+  ],
+  "key": {
+    "A": "minecraft:gold_ingot",
+    "B": "minecraft:bell",
+    "C": "minecraft:emerald",
+    "D": "minecraft:redstone_block",
+    "E": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "emerald_forge:broadcast_pillar",
+    "count": 1
+  }
+}

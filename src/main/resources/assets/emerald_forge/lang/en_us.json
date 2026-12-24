@@ -1,0 +1,23 @@
+{
+  "item.emerald_forge.admin_tablet": "Emerald Admin Tablet",
+  "item.emerald_forge.world_controller": "Cyan World Controller",
+  "item.emerald_forge.forge_core": "Emerald Forge Core",
+  "item.emerald_forge.admin_blade": "Forge Guardian Blade",
+  "item.emerald_forge.vitality_elixir": "Vitality Forge Elixir",
+  "item.emerald_forge.ar_admin_book": "Arabic Admin Book",
+  "item.emerald_forge.broadcast_horn": "Server Broadcast Horn",
+  "item.emerald_forge.player_menu_gem": "Player Menu Gem",
+  "item.emerald_forge.warp_compass": "Warp Hub Compass",
+  "item.emerald_forge.peace_fruit": "Golden Peace Fruit",
+  "block.emerald_forge.admin_console": "Emerald Forge Console",
+  "block.emerald_forge.core_beacon": "Cyan Core Beacon",
+  "block.emerald_forge.broadcast_pillar": "Broadcast Pillar",
+  "block.emerald_forge.player_kiosk": "Player Hub Kiosk",
+  "gui.emerald_forge.emerald_panel.title": "Emerald Forge Admin Hub",
+  "gui.emerald_forge.world_panel.title": "World & Gamemode Control",
+  "gui.emerald_forge.ar_admin_hub.title": "لوحة الإدارة الرئيسية",
+  "gui.emerald_forge.ar_broadcast_gui.title": "مركز الرسائل والعناوين",
+  "gui.emerald_forge.ar_server_gui.title": "إعدادات السيرفر والطقس",
+  "gui.emerald_forge.ar_player_hub.title": "قائمة خدمات اللاعب",
+  "itemGroup.emerald_forge.main": "Emerald Forge"
+}

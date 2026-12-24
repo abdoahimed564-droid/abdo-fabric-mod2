@@ -1,0 +1,28 @@
+package com.abdo.emerald_forge.item;
+
+import com.abdo.emerald_forge.network.ModPayloads;
+import com.abdo.emerald_forge.registry.ModProcedures;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+
+public class ForgeCoreItem extends Item {
+    public ForgeCoreItem(Item.Properties properties) {
+        super(properties);
+    }
+
+    @Override
+    public InteractionResult use(Level level, Player player, InteractionHand hand) {
+        // Custom item right-click hook
+        return InteractionResult.SUCCESS;
+    }
+
+    @Override
+    public boolean isFoil(ItemStack stack) {
+        return true;
+    }
+}
