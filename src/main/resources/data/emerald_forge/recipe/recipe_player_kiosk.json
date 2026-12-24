@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "DDD"
+  ],
+  "key": {
+    "A": "minecraft:glass",
+    "B": "minecraft:emerald",
+    "C": "minecraft:bookshelf",
+    "D": "minecraft:stone_bricks"
+  },
+  "result": {
+    "id": "emerald_forge:player_kiosk",
+    "count": 1
+  }
+}
