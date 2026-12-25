@@ -1,0 +1,14 @@
+{
+  "item.emerald_forge.warp_scroll": "Spawn Warp Scroll",
+  "item.emerald_forge.pickaxe_3": "Super Pickaxe",
+  "item.emerald_forge.wand_4": "Command Wand",
+  "item.emerald_forge.axe_5": "Heavy Battle Axe",
+  "block.emerald_forge.neon_core_block": "Neon Core Block",
+  "block.emerald_forge.strong_2": "Reinforced Block",
+  "gui.emerald_forge.ar_admin_hub.title": "لوحة الإدارة الرئيسية",
+  "gui.emerald_forge.ar_broadcast_gui.title": "مركز الرسائل والعناوين",
+  "gui.emerald_forge.ar_player_hub.title": "قائمة خدمات اللاعب",
+  "gui.emerald_forge.ar_server_gui.title": "إعدادات السيرفر والطقس",
+  "gui.emerald_forge.menu_gui_5.title": "قائمة رقم 5",
+  "itemGroup.emerald_forge.main": "Emerald Forge"
+}
