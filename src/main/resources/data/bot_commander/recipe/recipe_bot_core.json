@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": "minecraft:iron_ingot",
+    "B": "minecraft:redstone",
+    "C": "minecraft:diamond"
+  },
+  "result": {
+    "id": "bot_commander:bot_core",
+    "count": 2
+  }
+}

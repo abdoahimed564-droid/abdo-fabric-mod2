@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:sugar",
+    "minecraft:apple"
+  ],
+  "result": {
+    "id": "bot_commander:energy_ration",
+    "count": 2
+  }
+}

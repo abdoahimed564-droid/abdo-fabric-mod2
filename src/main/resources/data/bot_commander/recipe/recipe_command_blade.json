@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "B",
+    "C"
+  ],
+  "key": {
+    "A": "minecraft:diamond",
+    "B": "bot_commander:bot_core",
+    "C": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "bot_commander:command_blade",
+    "count": 1
+  }
+}
