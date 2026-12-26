@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "bot_commander:block/plasma_lamp_block"
-  }
-}
