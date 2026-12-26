@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "ACA",
+    " C "
+  ],
+  "key": {
+    "A": "bot_commander:quantum_ingot",
+    "B": "minecraft:iron_block",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "bot_commander:plasma_hammer",
+    "count": 1
+  }
+}

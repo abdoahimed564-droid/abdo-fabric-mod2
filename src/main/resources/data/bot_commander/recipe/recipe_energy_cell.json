@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BCB",
+    " D "
+  ],
+  "key": {
+    "A": "minecraft:gold_nugget",
+    "B": "minecraft:redstone",
+    "C": "minecraft:glowstone_dust",
+    "D": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "bot_commander:energy_cell",
+    "count": 4
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BCB",
+    " D "
+  ],
+  "key": {
+    "A": "minecraft:diamond",
+    "B": "bot_commander:quantum_ingot",
+    "C": "bot_commander:bot_core",
+    "D": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "bot_commander:mega_builder_staff",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    " B ",
+    " C "
+  ],
+  "key": {
+    "A": "minecraft:iron_ingot",
+    "B": "bot_commander:quantum_ingot",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "bot_commander:bot_repair_wrench",
+    "count": 1
+  }
+}

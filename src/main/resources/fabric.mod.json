@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "bot_commander",
+  "version": "${version}",
+  "name": "Bot Commander",
+  "description": "Command attack, defense, ally, and tower-building bots from an interactive Contr",
+  "authors": [
+    "abdo"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/"
+  },
+  "license": "MIT",
+  "icon": "assets/bot_commander/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.abdo.bot_commander.BotcommanderMod"
+    ],
+    "client": [
+      "com.abdo.bot_commander.BotcommanderModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
