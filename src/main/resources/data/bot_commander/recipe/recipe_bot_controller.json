@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "A": "minecraft:glass_pane",
+    "B": "minecraft:gold_ingot",
+    "C": "bot_commander:bot_core",
+    "D": "minecraft:iron_ingot",
+    "E": "minecraft:redstone"
+  },
+  "result": {
+    "id": "bot_commander:bot_controller",
+    "count": 1
+  }
+}
