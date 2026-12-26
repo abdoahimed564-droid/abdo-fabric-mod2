@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "bot_commander:block/quantum_ore"
+    }
+  }
+}

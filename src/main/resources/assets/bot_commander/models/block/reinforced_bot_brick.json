@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "bot_commander:block/reinforced_bot_brick"
+  }
+}
