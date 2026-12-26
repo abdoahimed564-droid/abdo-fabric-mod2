@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " AB",
+    " CA",
+    "D  "
+  ],
+  "key": {
+    "A": "bot_commander:bot_core",
+    "B": "minecraft:emerald",
+    "C": "minecraft:blaze_rod",
+    "D": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "bot_commander:builder_wand",
+    "count": 1
+  }
+}

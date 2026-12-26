@@ -1,0 +1,17 @@
+{
+  "item.bot_commander.bot_controller": "Bot Controller",
+  "item.bot_commander.builder_wand": "Tower Builder Wand",
+  "item.bot_commander.bot_core": "Bot AI Core",
+  "item.bot_commander.energy_cell": "Cyber Energy Cell",
+  "item.bot_commander.command_blade": "Commander Blade",
+  "item.bot_commander.signal_beacon": "Squad Recall Beacon",
+  "item.bot_commander.arabic_controller": "Arabic Bot Controller",
+  "block.bot_commander.bot_station": "Bot Forge Station",
+  "block.bot_commander.defense_turret_block": "Defense Core Block",
+  "block.bot_commander.tower_anchor": "Tower Anchor Block",
+  "block.bot_commander.quantum_ore": "Quantum Silicon Ore",
+  "gui.bot_commander.bot_hub_gui_ar.title": "لوحة تحكم البوتات",
+  "gui.bot_commander.builder_gui_ar.title": "قائمة بناء الأبراج",
+  "gui.bot_commander.squad_ops_gui_ar.title": "عمليات الفرقة",
+  "itemGroup.bot_commander.main": "Bot Commander"
+}
