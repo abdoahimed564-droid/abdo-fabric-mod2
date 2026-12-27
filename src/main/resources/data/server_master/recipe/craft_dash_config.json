@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:debug_stick",
+    "minecraft:debug_stick",
+    "minecraft:debug_stick",
+    "minecraft:debug_stick"
+  ],
+  "result": {
+    "id": "server_master:dash_config",
+    "count": 1
+  }
+}
