@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "server_master:strong_1",
+    "minecraft:debug_stick"
+  ],
+  "result": {
+    "id": "server_master:build_tool",
+    "count": 1
+  }
+}
