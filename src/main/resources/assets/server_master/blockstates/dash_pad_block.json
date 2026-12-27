@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "server_master:block/dash_pad_block"
+    }
+  }
+}
