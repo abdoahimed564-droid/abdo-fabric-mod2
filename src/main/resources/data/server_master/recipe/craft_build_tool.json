@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " AB",
+    " CA",
+    "D  "
+  ],
+  "key": {
+    "A": "minecraft:gold_ingot",
+    "B": "minecraft:stone_bricks",
+    "C": "server_master:control_core",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "server_master:build_tool",
+    "count": 1
+  }
+}

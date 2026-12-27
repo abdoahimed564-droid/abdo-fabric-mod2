@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "A": "minecraft:glass",
+    "B": "server_master:control_core",
+    "C": "minecraft:obsidian",
+    "D": "minecraft:emerald_block"
+  },
+  "result": {
+    "id": "server_master:command_beacon",
+    "count": 1
+  }
+}

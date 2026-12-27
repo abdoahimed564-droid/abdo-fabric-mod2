@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "B",
+    "C"
+  ],
+  "key": {
+    "A": "minecraft:diamond",
+    "B": "server_master:control_core",
+    "C": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "server_master:weather_wand",
+    "count": 1
+  }
+}
