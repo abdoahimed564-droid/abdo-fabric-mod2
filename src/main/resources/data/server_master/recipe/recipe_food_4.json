@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:stick",
+    "minecraft:stick",
+    "minecraft:crafting_table"
+  ],
+  "result": {
+    "id": "server_master:food_4",
+    "count": 4
+  }
+}

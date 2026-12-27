@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:stick",
+    "minecraft:crafting_table"
+  ],
+  "result": {
+    "id": "server_master:dash_config",
+    "count": 1
+  }
+}

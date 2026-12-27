@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": "minecraft:iron_ingot",
+    "B": "minecraft:redstone",
+    "C": "minecraft:glass_pane",
+    "D": "minecraft:compass"
+  },
+  "result": {
+    "id": "server_master:dash_config",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:crafting_table",
+    "minecraft:crafting_table"
+  ],
+  "result": {
+    "id": "server_master:strong_1",
+    "count": 64
+  }
+}

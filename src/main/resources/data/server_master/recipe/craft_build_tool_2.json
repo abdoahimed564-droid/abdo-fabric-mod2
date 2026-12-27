@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "key": {
+    "A": "minecraft:netherite_ingot",
+    "B": "minecraft:stick"
+  },
+  "result": {
+    "id": "server_master:build_tool",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": "minecraft:obsidian",
+    "B": "minecraft:iron_ingot",
+    "C": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "server_master:strong_1",
+    "count": 2
+  }
+}
